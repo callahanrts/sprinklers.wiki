@@ -33,16 +33,13 @@
 
 
 ### Spring
-Turf Supreme 16-6-8, broadcast 7.5 pounds per 1,000 square feet.
+21-7-14
 
 ### Summer
-> During the heat of the summer, your cool season grass will naturally slow
-> its growth. You want to fertilize with fertilizer very low in nitrogen high in
-> phosphorus and potassium. Ideal summer fertilizer is 6-24-24.
+16-6-8
 
 ### Late Summer
-> Should be applied as the temperatures start to cool off. The 16-6-8 or 21-7-14
-> will reinvigorate your lawn.
+21-7-14
 
 ### Winter Fertilizer
 > Should be applied November 1st. Winter fertilizer is crucial for a healthy
@@ -53,3 +50,4 @@ Turf Supreme 16-6-8, broadcast 7.5 pounds per 1,000 square feet.
 > Fertilize with the 6-24-24, as the low nitrogen will not stimulate top growth
 > and the high phosphorus and potassium will feed the root system throughout
 > the winter, resulting in a happy, healthy lawn in the spring.
+6-24-24
