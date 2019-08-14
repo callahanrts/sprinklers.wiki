@@ -1,1 +1,2 @@
-Welcome to the sprinklers wiki!
+[Fertilization](https://github.com/callahanrts/sprinklers/wiki/Fertilization)
+[Watering](https://github.com/callahanrts/sprinklers/wiki/Watering)
